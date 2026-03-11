@@ -1,0 +1,21 @@
+# 抢票任务配置示例
+tasks:
+  - name: "春节回家"
+    from_station: "北京"
+    to_station: "上海"
+    train_date: "2026-01-28"
+    # 目标车次，留空表示不限
+    train_numbers:
+      - "G1"
+      - "G3"
+      - "G5"
+    # 座位类型优先级（从高到低）
+    seat_types:
+      - "二等座"
+      - "一等座"
+      - "商务座"
+    # 乘客姓名（须与 12306 账号中的联系人一致）
+    passengers:
+      - "张三"
+    # 是否开启候补
+    candidate_enabled: true
